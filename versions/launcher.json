@@ -1,7 +1,7 @@
 {
-  "version": "1.1.72",
-  "archive": "https://github.com/wasone1/octopus-user/releases/download/launcher-1.1.72/Octopus-1.1.72.zip",
-  "sha256": "b74d2004c9f86971e0f51e22616d9b3bf178729f01e083eaf52d44deccbb3671",
+  "version": "1.1.73",
+  "archive": "https://github.com/wasone1/octopus-user/releases/download/launcher-1.1.73/Octopus-1.1.73.zip",
+  "sha256": "418de0fbeb860b4db2b028ad4907d3b35d4d35c3b4d29d5ce574d137f064e7af",
   "exe": "Octopus/Octopus.exe",
-  "signature": "L9P2pP5ovgUCoP2+i3QrOrEYXfyAeJGmajQnb4m16TrJnxQ+PMWmS8ZNzcsK2soAu9us/bGf+eBRQAy6ZCsA4Q=="
+  "signature": "yzH1U5IOP8DcoshVIOj5yJ9c2DkWt/oDZjiyNPiy/GGpvgnsZfAe9hhI7jjNALBYqutEf0Qu4Zqz4Eg4Okaifg=="
 }
