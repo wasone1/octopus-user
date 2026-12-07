@@ -1,7 +1,7 @@
 {
   "version": "1.0.88",
   "archive": "https://github.com/wasone1/octopus-user/releases/download/fishing-1.0.88/OctopusFishing-1.0.88.zip",
-  "sha256": "32e842f5bcb055ecdce9604bb8043745f352e92b81399433fc039831dcba35ee",
+  "sha256": "1335ab710bef7f9448accb70aa75b630f1dae1e84e90d894283f9b6d509d022a",
   "exe": "OctopusFishing/OctopusFishing.exe",
-  "signature": "bzsXi1kfv3RhPtNAWQsONVdRx6BJmq7xtNdBA3eE6wRzVmziYOSHO3IfCryw5KfbcFeNFacgBabr6IzTun7sqg=="
+  "signature": "CGmN4mJFNuTkNXYnnW3/kkwjgM9+PB4YzhCUtVnl0eALp4YhjsxMPL/3TArPbCJIz8VetzJ+ulOc6vGJmVyGHA=="
 }
