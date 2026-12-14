@@ -1,7 +1,7 @@
 {
   "version": "1.2.0",
   "archive": "https://github.com/wasone1/octopus-user/releases/download/addon-mobsignal-1.2.0/MobSignal-1.2.0.zip",
-  "sha256": "234fa064c421ad0e8d18d7c32314519eafc2509b027b21a0a360684515dadd06",
+  "sha256": "b4d8b60e0b954563463ad155addadf212a284aef82208a8f03a7f44b1387c319",
   "exe": "MobSignal/MobSignal.toc",
-  "signature": "yQkF8tNNzFmemgrM/CifN0V/neemOGTh7UBXn6ia3CRDUOuw+fIMpTBhT1nc60Pdic1KXPETEdz0kTBBrpcJRg=="
+  "signature": "FAysDICYkq0fNiUTwYCHxz1ytifYiAkWc75K9roD2Aq8izjSAmsB8cEO2C8uM3yx9Bn6uZwg/CiDpJrZ3q1WDg=="
 }
