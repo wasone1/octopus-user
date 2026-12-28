@@ -1,7 +1,7 @@
 {
   "version": "0.1.2",
   "archive": "https://github.com/wasone1/octopus-user/releases/download/mobs-0.1.2/OctopusFarm-0.1.2.zip",
-  "sha256": "d207899045c8ac4cbd33aa018b094557ef599f9bb34143bcfe4ae7581f40b843",
+  "sha256": "a87dc91a258564bbd61c1c7b7feda8e7f6b0168debb5b34c0963a14c8b598579",
   "exe": "OctopusFarm/OctopusFarm.exe",
-  "signature": "FryfGEVqAMVPJhr3RuK1mM5SyhsX+Cvtri3YBX4u3H5Cq6UZOAkc2zeMEujqB3WRPavZkeA30LMrWKAHVWws6A=="
+  "signature": "v2c0fJOulRns7xkXnzNVnTS1tmvelNyb5BvTXMyUKMaFl54VV9uYtUsCtI85JNgVsZ3vzrmslNWrq7vWvPDKMw=="
 }
