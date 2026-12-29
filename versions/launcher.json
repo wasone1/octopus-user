@@ -1,7 +1,7 @@
 {
   "version": "1.1.77",
   "archive": "https://github.com/wasone1/octopus-user/releases/download/launcher-1.1.77/Octopus-1.1.77.zip",
-  "sha256": "588f1e20c7c0d3553817baf93d03ebbc8c170d8a77b604150ae7fbaa6f4264cf",
+  "sha256": "16c8d960642c6d93a9290ddb2ba11e8ebbfef646ce327edddf6f9e3f3e808ee7",
   "exe": "Octopus/Octopus.exe",
-  "signature": "0th+qNGA/BbCEyK23vKYNQxr82WQ3VV9ZzopoQXMrit3MmRmPjU++emRWry4RxjSZIMIeSStNFyzDBHBSPtDSQ=="
+  "signature": "D+BMkLhAWgRrPDFNlN3969NvwhktiBWScTcf+XwdF/LMvL4wN6RpUVlqUaIlS1XMHCqrIgu5Tj0Rm3DioXMcFg=="
 }
